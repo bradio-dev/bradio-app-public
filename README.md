@@ -21,10 +21,10 @@
 EN | <!--[LV](README.lv.md) | [EE](README.ee.md) | [LT](README.lt.md) | [PL](README.pl.md) | [UA](README.ua.md)-->
 
 ---
-<!--
+
 <p align="center">
   <img src="screenshots/web/hero.png" width="720" alt="bradio.app web hero" />
-</p>-->
+</p>
 
 ## What is bradio.app
 
